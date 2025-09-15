@@ -17,8 +17,13 @@
 		<Antlr4 Include="SimpleCalc.g4">
 			<Visitor>true</Visitor>
 			<Listener>true</Listener>
+			<Antlr4OutDir>Generated</Antlr4OutDir>
 			<!-- Nota: evita usar <Package> ... > por ahora hasta compilar -->
 		</Antlr4>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Compile Include="Generated\**\*.cs" />
 	</ItemGroup>
 
 
